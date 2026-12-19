@@ -1,5 +1,6 @@
 # JanSahayak (जनसहायक) — AI Government Scheme Assistant
 
+**Live demo:** https://jansahayak-0vpz.onrender.com
 > Tell us a few things about yourself → get the Indian government schemes you may qualify for, in **English, हिन्दी and తెలుగు**.
 
 Built for the **SkillUp Hackathon × IBM SkillsBuild** — *AI for Impact → AI for Governance & Citizen Services*.
