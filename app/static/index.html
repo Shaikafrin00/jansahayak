@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JanSahayak</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1 id="title">JanSahayak</h1>
+      <p id="tagline" class="muted"></p>
+    </div>
+    <div id="lang-switch" class="lang-switch" role="group" aria-label="Language"></div>
+  </header>
+
+  <main>
+    <section class="card">
+      <p id="intro"></p>
+      <form id="profile-form" novalidate>
+        <div id="fields" class="grid"></div>
+        <div class="actions">
+          <button type="submit" id="btn-check" class="primary"></button>
+          <button type="button" id="btn-reset" class="ghost"></button>
+        </div>
+        <p id="privacy" class="muted small"></p>
+      </form>
+    </section>
+
+    <div id="error" class="error" hidden></div>
+    <section id="results" aria-live="polite"></section>
+  </main>
+
+  <footer>
+    <p id="disclaimer" class="muted small"></p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

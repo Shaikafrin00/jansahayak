@@ -1,0 +1,569 @@
+[
+  {
+    "id": "pm_kisan",
+    "apply_url": "https://pmkisan.gov.in/",
+    "documents": [
+      "aadhaar",
+      "bank_passbook",
+      "land_records"
+    ],
+    "rules": [
+      {
+        "field": "occupation",
+        "op": "eq",
+        "value": "farmer"
+      },
+      {
+        "field": "is_income_tax_payer",
+        "op": "eq",
+        "value": false
+      }
+    ],
+    "name": {
+      "en": "PM-KISAN Samman Nidhi",
+      "hi": "पीएम-किसान सम्मान निधि",
+      "te": "పీఎం-కిసాన్ సమ్మాన్ నిధి"
+    },
+    "summary": {
+      "en": "Income support for farmer families who own cultivable land.",
+      "hi": "कृषि योग्य भूमि वाले किसान परिवारों को आय सहायता।",
+      "te": "సాగు భూమి ఉన్న రైతు కుటుంబాలకు ఆదాయ సహాయం."
+    },
+    "benefit": {
+      "en": "₹6,000 per year, paid in three instalments directly to your bank account.",
+      "hi": "₹6,000 प्रति वर्ष, तीन किस्तों में सीधे बैंक खाते में।",
+      "te": "ఏటా ₹6,000, మూడు విడతలుగా నేరుగా బ్యాంక్ ఖాతాలో."
+    }
+  },
+  {
+    "id": "ayushman_bharat",
+    "apply_url": "https://pmjay.gov.in/",
+    "documents": [
+      "aadhaar",
+      "ration_card"
+    ],
+    "rules": [
+      {
+        "any": [
+          {
+            "field": "is_bpl",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "field": "age",
+            "op": "gte",
+            "value": 70
+          }
+        ]
+      }
+    ],
+    "name": {
+      "en": "Ayushman Bharat PM-JAY",
+      "hi": "आयुष्मान भारत पीएम-जय",
+      "te": "ఆయుష్మాన్ భారత్ పీఎం-జేఏవై"
+    },
+    "summary": {
+      "en": "Free hospital treatment cover for eligible poor and vulnerable families, and for senior citizens aged 70+.",
+      "hi": "पात्र गरीब व कमज़ोर परिवारों और 70+ आयु के वरिष्ठ नागरिकों के लिए अस्पताल में मुफ़्त इलाज।",
+      "te": "అర్హులైన పేద, బలహీన కుటుంబాలకు మరియు 70+ ఏళ్ల వయోవృద్ధులకు ఆసుపత్రిలో ఉచిత చికిత్స."
+    },
+    "benefit": {
+      "en": "Cashless health cover up to ₹5 lakh per family per year at empanelled hospitals.",
+      "hi": "सूचीबद्ध अस्पतालों में प्रति परिवार प्रति वर्ष ₹5 लाख तक का कैशलेस स्वास्थ्य कवर।",
+      "te": "నమోదిత ఆసుపత్రుల్లో కుటుంబానికి ఏటా ₹5 లక్షల వరకు నగదు రహిత ఆరోగ్య కవరేజ్."
+    }
+  },
+  {
+    "id": "pm_ujjwala",
+    "apply_url": "https://www.pmuy.gov.in/",
+    "documents": [
+      "aadhaar",
+      "ration_card",
+      "bank_passbook",
+      "photo"
+    ],
+    "rules": [
+      {
+        "field": "gender",
+        "op": "eq",
+        "value": "female"
+      },
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 18
+      },
+      {
+        "field": "is_bpl",
+        "op": "eq",
+        "value": true
+      },
+      {
+        "field": "has_lpg",
+        "op": "eq",
+        "value": false
+      }
+    ],
+    "name": {
+      "en": "PM Ujjwala Yojana",
+      "hi": "पीएम उज्ज्वला योजना",
+      "te": "పీఎం ఉజ్వల యోజన"
+    },
+    "summary": {
+      "en": "Free LPG connection for women from poor households.",
+      "hi": "गरीब परिवारों की महिलाओं को मुफ़्त एलपीजी कनेक्शन।",
+      "te": "పేద కుటుంబాల మహిళలకు ఉచిత ఎల్‌పీజీ కనెక్షన్."
+    },
+    "benefit": {
+      "en": "Deposit-free LPG connection; Ujjwala 2.0 also offered a free first refill and stove (check current terms).",
+      "hi": "बिना जमा राशि के एलपीजी कनेक्शन; उज्ज्वला 2.0 में पहला रिफिल और चूल्हा भी मुफ़्त था (वर्तमान शर्तें जाँचें)।",
+      "te": "డిపాజిట్ లేకుండా ఎల్‌పీజీ కనెక్షన్; ఉజ్వల 2.0లో మొదటి రీఫిల్, స్టవ్ కూడా ఉచితం (ప్రస్తుత నిబంధనలు చూడండి)."
+    }
+  },
+  {
+    "id": "pmay_gramin",
+    "apply_url": "https://pmayg.nic.in/",
+    "documents": [
+      "aadhaar",
+      "bank_passbook",
+      "ration_card",
+      "address_proof"
+    ],
+    "rules": [
+      {
+        "field": "area",
+        "op": "eq",
+        "value": "rural"
+      },
+      {
+        "field": "owns_pucca_house",
+        "op": "eq",
+        "value": false
+      },
+      {
+        "field": "is_bpl",
+        "op": "eq",
+        "value": true
+      }
+    ],
+    "name": {
+      "en": "PM Awas Yojana – Gramin",
+      "hi": "पीएम आवास योजना – ग्रामीण",
+      "te": "పీఎం ఆవాస్ యోజన – గ్రామీణ"
+    },
+    "summary": {
+      "en": "Financial help to build a pucca house for rural households without one.",
+      "hi": "बिना पक्के घर वाले ग्रामीण परिवारों को पक्का घर बनाने में मदद।",
+      "te": "పక్కా ఇల్లు లేని గ్రామీణ కుటుంబాలకు ఇల్లు కట్టుకోవడానికి సహాయం."
+    },
+    "benefit": {
+      "en": "Assistance of ₹1.2 lakh (₹1.3 lakh in hilly/difficult areas) for house construction.",
+      "hi": "घर निर्माण के लिए ₹1.2 लाख (पहाड़ी/दुर्गम क्षेत्रों में ₹1.3 लाख) की सहायता।",
+      "te": "ఇంటి నిర్మాణానికి ₹1.2 లక్షల సాయం (కొండ/కష్టతర ప్రాంతాల్లో ₹1.3 లక్షలు)."
+    }
+  },
+  {
+    "id": "pmay_urban",
+    "apply_url": "https://pmay-urban.gov.in/",
+    "documents": [
+      "aadhaar",
+      "bank_passbook",
+      "income_certificate",
+      "address_proof"
+    ],
+    "rules": [
+      {
+        "field": "area",
+        "op": "eq",
+        "value": "urban"
+      },
+      {
+        "field": "owns_pucca_house",
+        "op": "eq",
+        "value": false
+      },
+      {
+        "field": "annual_income",
+        "op": "lte",
+        "value": 900000
+      }
+    ],
+    "name": {
+      "en": "PM Awas Yojana – Urban 2.0",
+      "hi": "पीएम आवास योजना – शहरी 2.0",
+      "te": "పీఎం ఆవాస్ యోజన – అర్బన్ 2.0"
+    },
+    "summary": {
+      "en": "Housing support for urban families (EWS / LIG / MIG) without a pucca house.",
+      "hi": "बिना पक्के घर वाले शहरी परिवारों (EWS/LIG/MIG) के लिए आवास सहायता।",
+      "te": "పక్కా ఇల్లు లేని పట్టణ కుటుంబాలకు (EWS/LIG/MIG) గృహ సహాయం."
+    },
+    "benefit": {
+      "en": "Central assistance / interest subsidy on home loans or construction; amount depends on the component and income group.",
+      "hi": "होम लोन पर केंद्रीय सहायता/ब्याज सब्सिडी; राशि योजना के घटक और आय वर्ग पर निर्भर।",
+      "te": "గృహ రుణంపై కేంద్ర సహాయం / వడ్డీ రాయితీ; మొత్తం పథక విభాగం, ఆదాయ వర్గంపై ఆధారపడి ఉంటుంది."
+    }
+  },
+  {
+    "id": "post_matric_sc",
+    "apply_url": "https://scholarships.gov.in/",
+    "documents": [
+      "aadhaar",
+      "caste_certificate",
+      "income_certificate",
+      "marksheet",
+      "bank_passbook"
+    ],
+    "rules": [
+      {
+        "field": "occupation",
+        "op": "eq",
+        "value": "student"
+      },
+      {
+        "field": "category",
+        "op": "eq",
+        "value": "sc"
+      },
+      {
+        "field": "annual_income",
+        "op": "lte",
+        "value": 250000
+      }
+    ],
+    "name": {
+      "en": "Post-Matric Scholarship for SC Students",
+      "hi": "अनुसूचित जाति छात्रों के लिए पोस्ट-मैट्रिक छात्रवृत्ति",
+      "te": "ఎస్సీ విద్యార్థులకు పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్"
+    },
+    "summary": {
+      "en": "Fee and maintenance support for Scheduled Caste students studying after Class 10.",
+      "hi": "कक्षा 10 के बाद पढ़ रहे अनुसूचित जाति के छात्रों को फीस और रखरखाव सहायता।",
+      "te": "10వ తరగతి తర్వాత చదువుతున్న ఎస్సీ విద్యార్థులకు ఫీజు, నిర్వహణ సహాయం."
+    },
+    "benefit": {
+      "en": "Course-fee reimbursement and a monthly maintenance allowance (amount depends on the course).",
+      "hi": "कोर्स फीस की प्रतिपूर्ति और मासिक भत्ता (राशि कोर्स पर निर्भर)।",
+      "te": "కోర్సు ఫీజు రీయింబర్స్‌మెంట్, నెలవారీ నిర్వహణ భత్యం (మొత్తం కోర్సును బట్టి)."
+    }
+  },
+  {
+    "id": "sukanya_samriddhi",
+    "apply_url": "https://www.indiapost.gov.in/",
+    "documents": [
+      "birth_certificate",
+      "aadhaar",
+      "address_proof"
+    ],
+    "rules": [
+      {
+        "field": "has_girl_child_under_10",
+        "op": "eq",
+        "value": true
+      }
+    ],
+    "name": {
+      "en": "Sukanya Samriddhi Yojana",
+      "hi": "सुकन्या समृद्धि योजना",
+      "te": "సుకన్య సమృద్ధి యోజన"
+    },
+    "summary": {
+      "en": "High-interest savings scheme for a girl child's education and marriage expenses.",
+      "hi": "बेटी की पढ़ाई और विवाह के लिए अधिक ब्याज वाली बचत योजना।",
+      "te": "ఆడపిల్ల చదువు, పెళ్లి ఖర్చుల కోసం అధిక వడ్డీ పొదుపు పథకం."
+    },
+    "benefit": {
+      "en": "Government-set interest rate (revised quarterly) with tax benefits; deposits from ₹250 up to ₹1.5 lakh per year.",
+      "hi": "सरकार द्वारा तय ब्याज दर (तिमाही बदलती है) और कर लाभ; प्रति वर्ष ₹250 से ₹1.5 लाख तक जमा।",
+      "te": "ప్రభుత్వం నిర్ణయించిన వడ్డీ (త్రైమాసికంగా మారుతుంది), పన్ను ప్రయోజనాలు; ఏటా ₹250 నుండి ₹1.5 లక్షల వరకు జమ."
+    }
+  },
+  {
+    "id": "atal_pension",
+    "apply_url": "https://www.pfrda.org.in/",
+    "documents": [
+      "aadhaar",
+      "bank_passbook"
+    ],
+    "rules": [
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 18
+      },
+      {
+        "field": "age",
+        "op": "lte",
+        "value": 40
+      },
+      {
+        "field": "has_bank_account",
+        "op": "eq",
+        "value": true
+      },
+      {
+        "field": "is_income_tax_payer",
+        "op": "eq",
+        "value": false
+      }
+    ],
+    "name": {
+      "en": "Atal Pension Yojana",
+      "hi": "अटल पेंशन योजना",
+      "te": "అటల్ పెన్షన్ యోజన"
+    },
+    "summary": {
+      "en": "Guaranteed monthly pension after age 60 for workers in the unorganised sector.",
+      "hi": "असंगठित क्षेत्र के कामगारों को 60 वर्ष के बाद निश्चित मासिक पेंशन।",
+      "te": "అసంఘటిత రంగ కార్మికులకు 60 ఏళ్ల తర్వాత నిర్ణీత నెలవారీ పెన్షన్."
+    },
+    "benefit": {
+      "en": "Fixed pension of ₹1,000–₹5,000 per month from age 60, depending on your contribution.",
+      "hi": "योगदान के अनुसार 60 वर्ष से ₹1,000–₹5,000 प्रति माह की निश्चित पेंशन।",
+      "te": "మీ చందాను బట్టి 60 ఏళ్ల నుండి నెలకు ₹1,000–₹5,000 నిర్ణీత పెన్షన్."
+    }
+  },
+  {
+    "id": "pm_jan_dhan",
+    "apply_url": "https://pmjdy.gov.in/",
+    "documents": [
+      "aadhaar",
+      "address_proof",
+      "photo"
+    ],
+    "rules": [
+      {
+        "field": "has_bank_account",
+        "op": "eq",
+        "value": false
+      },
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 10
+      }
+    ],
+    "name": {
+      "en": "PM Jan Dhan Yojana",
+      "hi": "पीएम जन धन योजना",
+      "te": "పీఎం జన్ ధన్ యోజన"
+    },
+    "summary": {
+      "en": "Zero-balance basic bank account for everyone.",
+      "hi": "सभी के लिए ज़ीरो-बैलेंस बुनियादी बैंक खाता।",
+      "te": "అందరికీ జీరో-బ్యాలెన్స్ ప్రాథమిక బ్యాంక్ ఖాతా."
+    },
+    "benefit": {
+      "en": "Zero-balance account, RuPay debit card with accident insurance cover, and an overdraft facility.",
+      "hi": "ज़ीरो-बैलेंस खाता, दुर्घटना बीमा कवर के साथ रुपे डेबिट कार्ड और ओवरड्राफ्ट सुविधा।",
+      "te": "జీరో-బ్యాలెన్స్ ఖాతా, ప్రమాద బీమా కవరేజీతో రూపే డెబిట్ కార్డ్, ఓవర్‌డ్రాఫ్ట్ సౌకర్యం."
+    }
+  },
+  {
+    "id": "pm_mudra",
+    "apply_url": "https://www.mudra.org.in/",
+    "documents": [
+      "aadhaar",
+      "address_proof",
+      "business_plan",
+      "bank_passbook"
+    ],
+    "rules": [
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 18
+      },
+      {
+        "field": "occupation",
+        "op": "in",
+        "value": [
+          "self_employed",
+          "unemployed"
+        ]
+      }
+    ],
+    "name": {
+      "en": "PM MUDRA Yojana",
+      "hi": "पीएम मुद्रा योजना",
+      "te": "పీఎం ముద్ర యోజన"
+    },
+    "summary": {
+      "en": "Collateral-free loans for small non-farm businesses.",
+      "hi": "छोटे गैर-कृषि व्यवसायों के लिए बिना गारंटी ऋण।",
+      "te": "చిన్న వ్యవసాయేతర వ్యాపారాలకు పూచీకత్తు లేని రుణాలు."
+    },
+    "benefit": {
+      "en": "Loans in Shishu, Kishor and Tarun categories (limits are revised from time to time — check with your bank).",
+      "hi": "शिशु, किशोर और तरुण श्रेणियों में ऋण (सीमा समय-समय पर बदलती है — अपने बैंक से जाँचें)।",
+      "te": "శిశు, కిశోర్, తరుణ్ విభాగాల్లో రుణాలు (పరిమితులు మారుతుంటాయి — మీ బ్యాంక్‌లో సరిచూసుకోండి)."
+    }
+  },
+  {
+    "id": "stand_up_india",
+    "apply_url": "https://www.standupmitra.in/",
+    "documents": [
+      "aadhaar",
+      "caste_certificate",
+      "business_plan",
+      "address_proof"
+    ],
+    "rules": [
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 18
+      },
+      {
+        "any": [
+          {
+            "field": "category",
+            "op": "in",
+            "value": [
+              "sc",
+              "st"
+            ]
+          },
+          {
+            "field": "gender",
+            "op": "eq",
+            "value": "female"
+          }
+        ]
+      },
+      {
+        "field": "occupation",
+        "op": "in",
+        "value": [
+          "self_employed",
+          "unemployed"
+        ]
+      }
+    ],
+    "name": {
+      "en": "Stand-Up India",
+      "hi": "स्टैंड-अप इंडिया",
+      "te": "స్టాండ్-అప్ ఇండియా"
+    },
+    "summary": {
+      "en": "Bank loans for SC/ST and women entrepreneurs starting a new enterprise.",
+      "hi": "नया उद्यम शुरू करने वाले एससी/एसटी और महिला उद्यमियों के लिए बैंक ऋण।",
+      "te": "కొత్త సంస్థ ప్రారంభించే ఎస్సీ/ఎస్టీ, మహిళా వ్యాపారవేత్తలకు బ్యాంక్ రుణాలు."
+    },
+    "benefit": {
+      "en": "Bank loan between ₹10 lakh and ₹1 crore for a first-time (greenfield) manufacturing, services or trading business.",
+      "hi": "पहली बार शुरू होने वाले विनिर्माण, सेवा या व्यापार उद्यम के लिए ₹10 लाख से ₹1 करोड़ तक का बैंक ऋण।",
+      "te": "మొదటిసారి ప్రారంభించే తయారీ, సేవా లేదా వ్యాపార సంస్థకు ₹10 లక్షల నుండి ₹1 కోటి వరకు బ్యాంక్ రుణం."
+    }
+  },
+  {
+    "id": "pm_svanidhi",
+    "apply_url": "https://pmsvanidhi.mohua.gov.in/",
+    "documents": [
+      "aadhaar",
+      "vendor_id",
+      "bank_passbook"
+    ],
+    "rules": [
+      {
+        "field": "occupation",
+        "op": "eq",
+        "value": "street_vendor"
+      }
+    ],
+    "name": {
+      "en": "PM SVANidhi",
+      "hi": "पीएम स्वनिधि",
+      "te": "పీఎం స్వనిధి"
+    },
+    "summary": {
+      "en": "Low-cost working-capital loans for street vendors.",
+      "hi": "रेहड़ी-पटरी विक्रेताओं के लिए कम लागत का कार्यशील पूँजी ऋण।",
+      "te": "వీధి వ్యాపారులకు తక్కువ వ్యయంతో పని మూలధన రుణం."
+    },
+    "benefit": {
+      "en": "Collateral-free working-capital loan starting at ₹10,000, with interest subsidy and cashback for digital payments (limits may have been revised — check the portal).",
+      "hi": "₹10,000 से शुरू होने वाला बिना गारंटी का ऋण, ब्याज सब्सिडी और डिजिटल भुगतान पर कैशबैक (सीमा बदली हो सकती है — पोर्टल देखें)।",
+      "te": "₹10,000తో ప్రారంభమయ్యే పూచీకత్తు లేని రుణం, వడ్డీ రాయితీ, డిజిటల్ చెల్లింపులపై క్యాష్‌బ్యాక్ (పరిమితులు మారి ఉండవచ్చు — పోర్టల్ చూడండి)."
+    }
+  },
+  {
+    "id": "nsap_old_age",
+    "apply_url": "https://nsap.nic.in/",
+    "documents": [
+      "aadhaar",
+      "age_proof",
+      "ration_card",
+      "bank_passbook"
+    ],
+    "rules": [
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 60
+      },
+      {
+        "field": "is_bpl",
+        "op": "eq",
+        "value": true
+      }
+    ],
+    "name": {
+      "en": "Indira Gandhi National Old Age Pension (NSAP)",
+      "hi": "इंदिरा गांधी राष्ट्रीय वृद्धावस्था पेंशन (NSAP)",
+      "te": "ఇందిరా గాంధీ జాతీయ వృద్ధాప్య పెన్షన్ (NSAP)"
+    },
+    "summary": {
+      "en": "Monthly pension for elderly people from poor households.",
+      "hi": "गरीब परिवारों के बुज़ुर्गों के लिए मासिक पेंशन।",
+      "te": "పేద కుటుంబాల వృద్ధులకు నెలవారీ పెన్షన్."
+    },
+    "benefit": {
+      "en": "Monthly pension from the Centre (₹200–₹500 depending on age), often topped up by state governments.",
+      "hi": "केंद्र से मासिक पेंशन (आयु के अनुसार ₹200–₹500), अक्सर राज्य सरकारें इसमें और जोड़ती हैं।",
+      "te": "కేంద్రం నుండి నెలవారీ పెన్షన్ (వయస్సును బట్టి ₹200–₹500), రాష్ట్ర ప్రభుత్వాలు తరచూ అదనంగా కలుపుతాయి."
+    }
+  },
+  {
+    "id": "pm_matru_vandana",
+    "apply_url": "https://wcd.nic.in/",
+    "documents": [
+      "aadhaar",
+      "bank_passbook",
+      "mcp_card"
+    ],
+    "rules": [
+      {
+        "field": "gender",
+        "op": "eq",
+        "value": "female"
+      },
+      {
+        "field": "age",
+        "op": "gte",
+        "value": 19
+      },
+      {
+        "field": "is_pregnant",
+        "op": "eq",
+        "value": true
+      }
+    ],
+    "name": {
+      "en": "PM Matru Vandana Yojana",
+      "hi": "पीएम मातृ वंदना योजना",
+      "te": "పీఎం మాతృ వందన యోజన"
+    },
+    "summary": {
+      "en": "Cash support for pregnant and nursing mothers for their first living child.",
+      "hi": "पहले जीवित बच्चे के लिए गर्भवती और स्तनपान कराने वाली माताओं को नकद सहायता।",
+      "te": "మొదటి సంతానం కోసం గర్భిణులు, బాలింతలకు నగదు సహాయం."
+    },
+    "benefit": {
+      "en": "₹5,000 in instalments for the first child (check current rules for a second girl child).",
+      "hi": "पहले बच्चे के लिए किस्तों में ₹5,000 (दूसरी संतान बेटी होने पर वर्तमान नियम देखें)।",
+      "te": "మొదటి బిడ్డకు విడతల్లో ₹5,000 (రెండో సంతానం ఆడపిల్ల అయితే ప్రస్తుత నిబంధనలు చూడండి)."
+    }
+  }
+]
